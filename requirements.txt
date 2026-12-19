@@ -1,0 +1,6 @@
+python-telegram-bot==21.6
+motor==3.6.0
+pymongo==4.9.2
+flask==3.0.3
+gTTS>=2.5,<3
+tzdata
